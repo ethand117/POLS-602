@@ -5,7 +5,7 @@ rm(list = ls())
 set.seed(117)
 
 #2a.
-dta <- read.csv("thermometers.csv")
+dta <- read.csv("thermometers_hw03.csv")
 dta <- dta[!is.na(dta$ft_police) & !is.na(dta$ft_muslim), ]
 dta$party_id <- relevel(factor(dta$party_id), ref = "Democrat")
 
